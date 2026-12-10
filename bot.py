@@ -196,7 +196,11 @@ def start_bot_file(name):
 
     logfile = log_file(name)
 
+    # Keep the Hosting Manager's Telegram credentials private to this process.
+    # Uploaded child bots must use only their own token/configuration.
     env = os.environ.copy()
+    env.pop("BOT_TOKEN", None)
+    env.pop("TELEGRAM_BOT_TOKEN", None)
     env["PYTHONUNBUFFERED"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
 
