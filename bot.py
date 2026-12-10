@@ -19,7 +19,7 @@ from pathlib import Path
 # CONFIGURATION
 # ============================================================
 
-BOT_TOKEN = os.getenv("7864775009:AAFv3hzaMkRVGtmIeOGGvlNramzhhxoimEY", "7864775009:AAFv3hzaMkRVGtmIeOGGvlNramzhhxoimEY").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
 ADMIN_ID = 7233128595
 
 if not BOT_TOKEN:
